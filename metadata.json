@@ -1,0 +1,6 @@
+{
+  "name": "Veil Privacy Browser",
+  "description": "Free privacy-first web browser with integrated server relay, tracker and script stripping, private search, and verified public onion directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
